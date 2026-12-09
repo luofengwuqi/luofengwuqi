@@ -7,11 +7,27 @@
 | 路径 | 作用 |
 |---|---|
 | `README.md` | 主页内容。只用 GitHub 允许的标签（`align` / `width` / `height` / `<picture>`），`style` 属性会被 GitHub 剥掉 |
-| `assets/avatar.jpg` | 头像，112×112 显示 |
-| `assets/icons/*.svg` | 技术图标，来源 Devicon，显示尺寸 42×42 |
+| `assets/avatar-round.svg` | 圆形头像（由 jpg 裁切生成，见下） |
+| `assets/stack.svg` | 右栏技术图标合成图（标题 + 8 个图标，4×2） |
+| `assets/icons/*.svg` | 技术图标源文件，来源 Devicon，显示尺寸 42×42 |
 | `.github/workflows/snake.yml` | 每日生成贡献格子动画 |
 | `tests/profile.test.mjs` | README 契约测试，Action 里生成前先跑 |
-| `scripts/build-preview.py` | 本地预览，把 README 渲染成自包含 HTML |
+| `scripts/build-preview.py` | 本地预览（自包含 HTML，离线可看） |
+| `scripts/build-gfm.cjs` | 用 marked + GitHub 官方 CSS 渲染预览，最接近真实 |
+| `scripts/preflight.py` | **用 GitHub 的 /markdown 接口渲染**，上线前核对浮动/表格等布局 |
+| `scripts/make-round-avatar.py` | 把方形头像裁成圆形 SVG |
+| `scripts/build-stack-svg.py` | 合成右栏图标图；改图标或顺序后必须重跑 |
+
+## 为什么没有用表格
+
+实测 GitHub 的 `/markdown` 接口会把 `style` 和 `border="0"` 全部剥掉，表格边框来自全局样式，纯 HTML 去不掉。所以左右两栏改用浮动实现：
+
+- 左栏：`<img align="left">` 浮动头像，姓名和副标题绕排在右侧
+- 右栏：整组图标合成一张 `stack.svg`，用 `align="right"` 浮动（HTML 无法让一组 `<img>` 整体浮动）
+- `<br clear="left" />` 让技术栈和链接落到头像下方，但不越过右栏
+
+代价：右栏图标变成一张图，单个图标不再可点击、没有 hover 提示。要恢复可点击就得退回表格版（带边框）。
+
 
 ## 本地检查
 
