@@ -4,9 +4,9 @@
 
 <h3 align="center">芜柒 <sub>/ luofengwuqi</sub></h3>
 
-<p align="center">桌面应用 &middot; 自动化脚本 &middot; 本地模型</p>
+<p align="center">音乐区最失败的程序媛</p>
 
-<p align="center">Python &amp; TypeScript</p>
+<p align="center">Java &middot; Spring Boot &middot; Vue 3</p>
 
 <p align="center">
   <a href="https://github.com/luofengwuqi?tab=repositories">Repositories</a>
@@ -17,15 +17,14 @@
 ### Languages & Tools
 
 <p>
-  <a href="https://www.python.org/" title="Python"><img src="assets/icons/python.svg" width="42" height="42" alt="Python" /></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="assets/icons/typescript.svg" width="42" height="42" alt="TypeScript" /></a>&nbsp;&nbsp;
-  <a href="https://nodejs.org/" title="Node.js"><img src="assets/icons/nodejs.svg" width="42" height="42" alt="Node.js" /></a>&nbsp;&nbsp;
-  <a href="https://www.electronjs.org/" title="Electron"><img src="assets/icons/electron.svg" width="42" height="42" alt="Electron" /></a>&nbsp;&nbsp;
-  <a href="https://developer.android.com/" title="Android"><img src="assets/icons/android.svg" width="42" height="42" alt="Android" /></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/" title="Docker"><img src="assets/icons/docker.svg" width="42" height="42" alt="Docker" /></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com/" title="Git"><img src="assets/icons/git.svg" width="42" height="42" alt="Git" /></a>&nbsp;&nbsp;
+  <a href="https://www.java.com/" title="Java"><img src="assets/icons/java.svg" width="42" height="42" alt="Java" /></a>&nbsp;&nbsp;
+  <a href="https://spring.io/" title="Spring Boot"><img src="assets/icons/spring.svg" width="42" height="42" alt="Spring Boot" /></a>&nbsp;&nbsp;
+  <a href="https://www.mysql.com/" title="MySQL"><img src="assets/icons/mysql.svg" width="42" height="42" alt="MySQL" /></a>&nbsp;&nbsp;
+  <a href="https://redis.io/" title="Redis"><img src="assets/icons/redis.svg" width="42" height="42" alt="Redis" /></a>&nbsp;&nbsp;
+  <a href="https://vuejs.org/" title="Vue 3"><img src="assets/icons/vuejs.svg" width="42" height="42" alt="Vue 3" /></a>&nbsp;&nbsp;
   <a href="https://www.kernel.org/" title="Linux"><img src="assets/icons/linux.svg" width="42" height="42" alt="Linux" /></a>&nbsp;&nbsp;
-  <a href="https://www.blender.org/" title="Blender"><img src="assets/icons/blender.svg" width="42" height="42" alt="Blender" /></a>
+  <a href="https://git-scm.com/" title="Git"><img src="assets/icons/git.svg" width="42" height="42" alt="Git" /></a>&nbsp;&nbsp;
+  <a href="https://www.electronjs.org/" title="Electron"><img src="assets/icons/electron.svg" width="42" height="42" alt="Electron" /></a>
 </p>
 
 ### Contributions
