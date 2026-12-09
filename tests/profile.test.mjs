@@ -21,7 +21,8 @@ test("README 中每个 img 都有 alt，本地图片必须真实存在", () => {
 		assert.equal(exists(src), true, `本地图片不存在: ${src}`);
 	}
 
-	assert.ok(markdown.includes("assets/avatar.jpg"), "头像应使用本地文件");
+	assert.match(markdown, /assets\/avatar(-round)?\.(svg|jpg)/, "头像应使用本地文件");
+	assert.equal(exists("assets/avatar-round.svg"), true, "圆形头像 SVG 不存在，先跑 scripts/make-round-avatar.py");
 });
 
 test("README 用 picture 提供深浅双主题，且指向 output 分支", () => {
