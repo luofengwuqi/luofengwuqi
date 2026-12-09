@@ -14,7 +14,7 @@
   <a href="https://github.com/luofengwuqi">GitHub</a>
 </p>
 
-### Languages &amp; tools
+### Languages & Tools
 
 <p>
   <a href="https://www.python.org/" title="Python"><img src="assets/icons/python.svg" width="42" height="42" alt="Python" /></a>&nbsp;&nbsp;
