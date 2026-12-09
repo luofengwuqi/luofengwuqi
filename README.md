@@ -24,9 +24,9 @@
         <br />
         <br />
         <a href="https://vuejs.org/" title="Vue 3"><img src="assets/icons/vuejs.svg" width="42" height="42" alt="Vue 3" /></a>&nbsp;&nbsp;
+        <a href="https://www.electronjs.org/" title="Electron"><img src="assets/icons/electron.svg" width="42" height="42" alt="Electron" /></a>&nbsp;&nbsp;
         <a href="https://www.kernel.org/" title="Linux"><img src="assets/icons/linux.svg" width="42" height="42" alt="Linux" /></a>&nbsp;&nbsp;
-        <a href="https://git-scm.com/" title="Git"><img src="assets/icons/git.svg" width="42" height="42" alt="Git" /></a>&nbsp;&nbsp;
-        <a href="https://www.electronjs.org/" title="Electron"><img src="assets/icons/electron.svg" width="42" height="42" alt="Electron" /></a>
+        <a href="https://git-scm.com/" title="Git"><img src="assets/icons/git.svg" width="42" height="42" alt="Git" /></a>
       </p>
     </td>
   </tr>
