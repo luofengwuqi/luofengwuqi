@@ -1,8 +1,8 @@
 <table>
   <tr>
-    <td width="310" valign="top">
+    <td width="340" valign="top">
       <p>
-        <img src="assets/avatar.jpg" width="112" height="112" align="left" alt="芜柒 (luofengwuqi) 的头像" />
+        <img src="assets/avatar-round.svg" width="96" height="96" align="left" alt="芜柒 (luofengwuqi) 的头像" />
       </p>
       <h3>芜柒 <sub>/ luofengwuqi</sub></h3>
       <p>音乐区最失败的程序媛</p>
