@@ -2,6 +2,8 @@
 
 # 我是芜柒 幸会
 
+<img src="assets/stack.svg" width="240" height="152" align="right" alt="技术栈：Java、Spring Boot、MySQL、Redis、Vue 3、Electron、Linux、Git" />
+
 <p>
 这是一只码龄三年的java苦手 同时也在积极拥抱AI时代<br />
 爱折腾 手搓过软件 捡垃圾搭了服务器<br />
@@ -9,6 +11,8 @@
 了解更多：<a href="https://www.hundun.fashion">www.hundun.fashion</a><br />
 合作联系：<a href="mailto:luofengwuqi@gmail.com">luofengwuqi@gmail.com</a>
 </p>
+
+<br clear="right" />
 
 ### Contributions
 

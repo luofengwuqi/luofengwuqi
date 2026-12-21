@@ -25,7 +25,7 @@ test("README 中每个 img 都有 alt，本地图片必须真实存在", () => {
 	assert.equal(exists("assets/desk-banner.png"), true, "背景图不存在");
 });
 
-test("README 展示新的自介与链接，旧侧栏资源已清理", () => {
+test("README 展示中文自介与链接，旧头像已清理", () => {
 	const markdown = read("README.md");
 	const intro = [
 		"# 我是芜柒 幸会",
@@ -39,18 +39,23 @@ test("README 展示新的自介与链接，旧侧栏资源已清理", () => {
 	for (const line of intro) {
 		assert.ok(markdown.includes(line), `缺少简介：${line}`);
 	}
-	assert.doesNotMatch(markdown, /avatar-round|assets\/avatar|stack\.svg|音乐区最失败的程序媛|Repositories/);
+	assert.doesNotMatch(markdown, /avatar-round|assets\/avatar|音乐区最失败的程序媛|Repositories/);
 
 	for (const legacy of [
 		"assets/avatar.jpg",
 		"assets/avatar-round.svg",
-		"assets/stack.svg",
-		"assets/icons",
 		"scripts/make-round-avatar.py",
-		"scripts/build-stack-svg.py",
 	]) {
 		assert.equal(exists(legacy), false, `旧资源未清理：${legacy}`);
 	}
+});
+
+test("README 保留右侧的八项技术栈图标", () => {
+	const markdown = read("README.md");
+	const stack = markdown.match(/<img\b[^>]*\bsrc="assets\/stack\.svg"[^>]*>/)?.[0];
+	assert.ok(stack, "缺少技术栈图片");
+	assert.match(stack, /\balign="right"/);
+	assert.match(stack, /alt="技术栈：Java、Spring Boot、MySQL、Redis、Vue 3、Electron、Linux、Git"/);
 });
 
 test("README 用 picture 提供深浅双主题，且指向 output 分支", () => {

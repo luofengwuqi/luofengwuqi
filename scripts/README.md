@@ -6,8 +6,9 @@
 
 | 路径 | 作用 |
 |---|---|
-| `README.md` | 主页内容：顶部通栏背景图 + 中文自介 + 贡献动画。只用 GitHub 允许的标签，`style` 属性会被 GitHub 剥掉 |
+| `README.md` | 主页内容包括顶部横幅、中文自介、技术栈和贡献动画 |
 | `assets/desk-banner.png` | GPT Image 生成的暖色像素风桌面横幅 |
+| `assets/stack.svg` | 由 `scripts/build-stack-svg.py` 从 `assets/icons/` 合成的技术栈图标 |
 | `.github/workflows/snake.yml` | 每日生成贡献格子动画 |
 | `tests/profile.test.mjs` | README 契约测试，Action 里生成前先跑 |
 | `scripts/build-preview.py` | 本地预览（自包含 HTML，离线可看） |
@@ -18,6 +19,7 @@
 
 - 顶部：`<img src="assets/desk-banner.png" width="100%" ... />`，由 GitHub 自动限制最大宽度。
 - 图下：`# 我是芜柒 幸会` 标题 + 五行自介；网址和邮箱使用普通 `<a>`，窄屏下自然换行，可分别点击。
+- 自介右侧使用 `align="right"` 放置技术栈。修改图标后运行 `python3 scripts/build-stack-svg.py`。
 - 底部：`<picture>` 按深浅色主题切换贡献格子动画。
 
 GitHub 会剥掉 `style`，不要依赖自定义 CSS 或绝对定位。自介文字必须留在 Markdown/HTML 里，不能烤进背景图，才能选择、换行和点击。
@@ -33,7 +35,7 @@ python3 scripts/build-preview.py   # 生成 preview.html，浏览器打开
 测试锁住的几条规矩：
 
 - 每个 `<img>` 必须有 `alt`，本地路径必须真实存在（防止主页出现破图）
-- README 保留新背景图、六行自介和可点击的网址/邮箱，旧头像与技术栈资源不能回归
+- README 包含横幅、中文自介、可点击的网址和邮箱，以及八项技术栈图标
 - 禁止 `shields.io` / `komarev` / `github-profile-trophy` 这类第三方卡片（服务挂了主页就废）
 - workflow 不许出现 `secrets.*`，也不许把 PAT 写进去
 
