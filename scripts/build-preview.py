@@ -67,10 +67,15 @@ def block_to_html(block: str) -> str:
 
 
 def inline_text(text: str) -> str:
-    text = html.escape(text, quote=False)
+    text = html.escape(text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
-    return text
+    text = re.sub(
+        r"\[([^\]\n<>]+)\]\(((?:https?://|mailto:)[^\s)<>]+)\)",
+        r'<a href="\2">\1</a>',
+        text,
+    )
+    return text.replace("\\\n", "<br />\n")
 
 
 def build_body(markdown: str) -> str:

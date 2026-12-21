@@ -4,13 +4,11 @@
 
 <img src="assets/stack.svg" width="240" height="152" align="right" alt="技术栈：Java、Spring Boot、MySQL、Redis、Vue 3、Electron、Linux、Git" />
 
-<p>
-这是一只码龄三年的java苦手 同时也在积极拥抱AI时代<br />
-爱折腾 手搓过软件 捡垃圾搭了服务器<br />
-也是个捯饬各种乐器 抱着ACG不撒手的私宅（）<br />
-了解更多：<a href="https://www.hundun.fashion">www.hundun.fashion</a><br />
-合作联系：<a href="mailto:luofengwuqi@gmail.com">luofengwuqi@gmail.com</a>
-</p>
+这是一只**码龄三年的java苦手** 同时也在积极拥抱**AI时代**\
+爱折腾 **手搓过软件** **捡垃圾搭了服务器**\
+也是个捯饬**各种乐器** 抱着**ACG**不撒手的私宅（）\
+**了解更多**：[www.hundun.fashion](https://www.hundun.fashion/)\
+**合作联系**：[luofengwuqi@gmail.com](mailto:luofengwuqi@gmail.com)
 
 <br clear="right" />
 

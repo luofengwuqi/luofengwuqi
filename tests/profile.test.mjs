@@ -27,17 +27,18 @@ test("README 中每个 img 都有 alt，本地图片必须真实存在", () => {
 
 test("README 展示中文自介与链接，旧头像已清理", () => {
 	const markdown = read("README.md");
+	const plainIntro = markdown.replaceAll("**", "");
 	const intro = [
 		"# 我是芜柒 幸会",
 		"这是一只码龄三年的java苦手 同时也在积极拥抱AI时代",
 		"爱折腾 手搓过软件 捡垃圾搭了服务器",
 		"也是个捯饬各种乐器 抱着ACG不撒手的私宅（）",
-		'了解更多：<a href="https://www.hundun.fashion">www.hundun.fashion</a>',
-		'合作联系：<a href="mailto:luofengwuqi@gmail.com">luofengwuqi@gmail.com</a>',
+		"了解更多：[www.hundun.fashion](https://www.hundun.fashion/)",
+		"合作联系：[luofengwuqi@gmail.com](mailto:luofengwuqi@gmail.com)",
 	];
 
 	for (const line of intro) {
-		assert.ok(markdown.includes(line), `缺少简介：${line}`);
+		assert.ok(plainIntro.includes(line), `缺少简介：${line}`);
 	}
 	assert.doesNotMatch(markdown, /avatar-round|assets\/avatar|音乐区最失败的程序媛|Repositories/);
 

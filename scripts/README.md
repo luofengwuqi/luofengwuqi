@@ -18,7 +18,7 @@
 ## 布局
 
 - 顶部：`<img src="assets/desk-banner.png" width="100%" ... />`，由 GitHub 自动限制最大宽度。
-- 图下：`# 我是芜柒 幸会` 标题 + 五行自介；网址和邮箱使用普通 `<a>`，窄屏下自然换行，可分别点击。
+- 横幅下方是 `# 我是芜柒 幸会` 和五行自介，重点用 Markdown 加粗，网址和邮箱可点击。
 - 自介右侧使用 `align="right"` 放置技术栈。修改图标后运行 `python3 scripts/build-stack-svg.py`。
 - 底部：`<picture>` 按深浅色主题切换贡献格子动画。
 
