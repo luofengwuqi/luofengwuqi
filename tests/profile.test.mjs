@@ -21,8 +21,36 @@ test("README 中每个 img 都有 alt，本地图片必须真实存在", () => {
 		assert.equal(exists(src), true, `本地图片不存在: ${src}`);
 	}
 
-	assert.match(markdown, /assets\/avatar(-round)?\.(svg|jpg)/, "头像应使用本地文件");
-	assert.equal(exists("assets/avatar-round.svg"), true, "圆形头像 SVG 不存在，先跑 scripts/make-round-avatar.py");
+	assert.match(markdown, /<img[^>]+src="assets\/desk-banner\.png"[^>]+width="100%"/, "顶部应使用本地通栏背景图");
+	assert.equal(exists("assets/desk-banner.png"), true, "背景图不存在");
+});
+
+test("README 展示新的自介与链接，旧侧栏资源已清理", () => {
+	const markdown = read("README.md");
+	const intro = [
+		"# 我是芜柒 幸会",
+		"这是一只码龄三年的java苦手 同时也在积极拥抱AI时代",
+		"爱折腾 手搓过软件 捡垃圾搭了服务器",
+		"也是个捯饬各种乐器 抱着ACG不撒手的私宅（）",
+		'了解更多：<a href="https://www.hundun.fashion">www.hundun.fashion</a>',
+		'合作联系：<a href="mailto:luofengwuqi@gmail.com">luofengwuqi@gmail.com</a>',
+	];
+
+	for (const line of intro) {
+		assert.ok(markdown.includes(line), `缺少简介：${line}`);
+	}
+	assert.doesNotMatch(markdown, /avatar-round|assets\/avatar|stack\.svg|音乐区最失败的程序媛|Repositories/);
+
+	for (const legacy of [
+		"assets/avatar.jpg",
+		"assets/avatar-round.svg",
+		"assets/stack.svg",
+		"assets/icons",
+		"scripts/make-round-avatar.py",
+		"scripts/build-stack-svg.py",
+	]) {
+		assert.equal(exists(legacy), false, `旧资源未清理：${legacy}`);
+	}
 });
 
 test("README 用 picture 提供深浅双主题，且指向 output 分支", () => {

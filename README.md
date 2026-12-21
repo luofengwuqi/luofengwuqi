@@ -1,20 +1,13 @@
-<p>
-  <img src="assets/avatar-round.svg" width="96" height="96" align="left" alt="芜柒 (luofengwuqi) 的头像" />
-  <img src="assets/stack.svg" width="240" height="152" align="right" alt="技术栈：Java、Spring Boot、MySQL、Redis、Vue 3、Electron、Linux、Git" />
-</p>
+<img src="assets/desk-banner.png" width="100%" alt="暖色像素风桌角，单屏居中，桌上摆着 Nintendo Switch、灰蓝键盘和惠普 800 G4 小主机，后面是漫画书架、木吉他与钢琴" />
 
-<h3>芜柒 <sub>/ luofengwuqi</sub></h3>
-
-<p>音乐区最失败的程序媛</p>
-
-<br clear="left" />
-
-<p>Java &middot; Spring Boot &middot; Vue 3</p>
+# 我是芜柒 幸会
 
 <p>
-  <a href="https://github.com/luofengwuqi?tab=repositories">Repositories</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/luofengwuqi">GitHub</a>
+这是一只码龄三年的java苦手 同时也在积极拥抱AI时代<br />
+爱折腾 手搓过软件 捡垃圾搭了服务器<br />
+也是个捯饬各种乐器 抱着ACG不撒手的私宅（）<br />
+了解更多：<a href="https://www.hundun.fashion">www.hundun.fashion</a><br />
+合作联系：<a href="mailto:luofengwuqi@gmail.com">luofengwuqi@gmail.com</a>
 </p>
 
 ### Contributions

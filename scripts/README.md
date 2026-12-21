@@ -6,27 +6,21 @@
 
 | 路径 | 作用 |
 |---|---|
-| `README.md` | 主页内容。只用 GitHub 允许的标签（`align` / `width` / `height` / `<picture>`），`style` 属性会被 GitHub 剥掉 |
-| `assets/avatar-round.svg` | 圆形头像（由 jpg 裁切生成，见下） |
-| `assets/stack.svg` | 右栏技术图标合成图（标题 + 8 个图标，4×2） |
-| `assets/icons/*.svg` | 技术图标源文件，来源 Devicon，显示尺寸 42×42 |
+| `README.md` | 主页内容：顶部通栏背景图 + 中文自介 + 贡献动画。只用 GitHub 允许的标签，`style` 属性会被 GitHub 剥掉 |
+| `assets/desk-banner.png` | GPT Image 生成的暖色像素风桌面横幅 |
 | `.github/workflows/snake.yml` | 每日生成贡献格子动画 |
 | `tests/profile.test.mjs` | README 契约测试，Action 里生成前先跑 |
 | `scripts/build-preview.py` | 本地预览（自包含 HTML，离线可看） |
 | `scripts/build-gfm.cjs` | 用 marked + GitHub 官方 CSS 渲染预览，最接近真实 |
-| `scripts/preflight.py` | **用 GitHub 的 /markdown 接口渲染**，上线前核对浮动/表格等布局 |
-| `scripts/make-round-avatar.py` | 把方形头像裁成圆形 SVG |
-| `scripts/build-stack-svg.py` | 合成右栏图标图；改图标或顺序后必须重跑 |
+| `scripts/preflight.py` | **用 GitHub 的 /markdown 接口渲染**，上线前核对实际排版 |
 
-## 为什么没有用表格
+## 布局
 
-实测 GitHub 的 `/markdown` 接口会把 `style` 和 `border="0"` 全部剥掉，表格边框来自全局样式，纯 HTML 去不掉。所以左右两栏改用浮动实现：
+- 顶部：`<img src="assets/desk-banner.png" width="100%" ... />`，由 GitHub 自动限制最大宽度。
+- 图下：`# 我是芜柒 幸会` 标题 + 五行自介；网址和邮箱使用普通 `<a>`，窄屏下自然换行，可分别点击。
+- 底部：`<picture>` 按深浅色主题切换贡献格子动画。
 
-- 左栏：`<img align="left">` 浮动头像，姓名和副标题绕排在右侧
-- 右栏：整组图标合成一张 `stack.svg`，用 `align="right"` 浮动（HTML 无法让一组 `<img>` 整体浮动）
-- `<br clear="left" />` 让技术栈和链接落到头像下方，但不越过右栏
-
-代价：右栏图标变成一张图，单个图标不再可点击、没有 hover 提示。要恢复可点击就得退回表格版（带边框）。
+GitHub 会剥掉 `style`，不要依赖自定义 CSS 或绝对定位。自介文字必须留在 Markdown/HTML 里，不能烤进背景图，才能选择、换行和点击。
 
 
 ## 本地检查
@@ -39,6 +33,7 @@ python3 scripts/build-preview.py   # 生成 preview.html，浏览器打开
 测试锁住的几条规矩：
 
 - 每个 `<img>` 必须有 `alt`，本地路径必须真实存在（防止主页出现破图）
+- README 保留新背景图、六行自介和可点击的网址/邮箱，旧头像与技术栈资源不能回归
 - 禁止 `shields.io` / `komarev` / `github-profile-trophy` 这类第三方卡片（服务挂了主页就废）
 - workflow 不许出现 `secrets.*`，也不许把 PAT 写进去
 
