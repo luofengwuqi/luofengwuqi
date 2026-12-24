@@ -18,4 +18,4 @@
   <img src="https://raw.githubusercontent.com/luofengwuqi/luofengwuqi/output/snake.svg" width="100%" alt="luofengwuqi 的贡献格子动画" />
 </picture>
 
-<img src="assets/desk-banner.png" width="100%" alt="暖色像素风桌角，单屏居中，桌上摆着 Nintendo Switch、灰蓝键盘和惠普 800 G4 小主机，后面是漫画书架、木吉他与钢琴" />
+<!-- <img src="assets/desk-banner.png" width="100%" alt="暖色像素风桌角，单屏居中，桌上摆着 Nintendo Switch、灰蓝键盘和惠普 800 G4 小主机，后面是漫画书架、木吉他与钢琴" /> -->
